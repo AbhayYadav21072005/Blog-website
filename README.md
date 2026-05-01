@@ -1,2 +1,24 @@
-# Blog-website
-Ink &amp; Horizon is a modern, fully responsive blog website built using HTML, CSS, and JavaScript, designed to deliver a clean reading experience with interactive features and elegant UI design. This project demonstrates strong front-end development skills, including dynamic content rendering, user interaction, and responsive layouts.
+# Blog Website Project
+
+## 📌 Description
+A responsive blog website built using HTML, CSS, and JavaScript. Users can read posts and add comments.
+
+## 🚀 Features
+- 3 Blog Posts
+- Navigation Menu
+- Comment System
+- Responsive Design
+
+## 🛠️ Technologies
+- HTML
+- CSS
+- JavaScript
+
+## ▶️ How to Run
+1. Extract ZIP file
+2. Open index.html in browser
+
+## ✨ Extra Features (Optional Ideas)
+- Search functionality
+- Dark mode
+- Local storage for comments

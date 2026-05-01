@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink & Horizon Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- The hero introduces the blog and frames the content for visitors. -->
+    <header class="hero">
+        <div class="hero__content">
+            <p class="eyebrow">Creative Front-End Blog</p>
+            <h1>Ink & Horizon</h1>
+            <p class="hero__intro">
+                Stories about design, technology, and meaningful travel experiences told through a modern,
+                reader-friendly blog layout.
+            </p>
+            <div class="hero__actions">
+                <a href="#posts-section" class="button button--primary">Explore Posts</a>
+                <a href="#about-blog" class="button button--ghost">About This Blog</a>
+            </div>
+        </div>
+        <div class="hero__card" id="about-blog">
+            <p class="hero__card-label">This Week</p>
+            <h2>Fresh ideas, thoughtful writing, and a comment space for every post.</h2>
+            <p>
+                Built with HTML, CSS, and JavaScript to demonstrate responsive layout, post navigation,
+                search, and interactive comments.
+            </p>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <!-- The sidebar provides quick navigation and search tools. -->
+        <aside class="sidebar">
+            <section class="panel">
+                <h2>Navigation</h2>
+                <nav aria-label="Blog post navigation">
+                    <ul id="nav-list" class="nav-list"></ul>
+                </nav>
+            </section>
+
+            <section class="panel">
+                <h2>Search Posts</h2>
+                <label class="sr-only" for="search-input">Search blog posts</label>
+                <input
+                    type="search"
+                    id="search-input"
+                    class="search-input"
+                    placeholder="Search by title, topic, or keyword"
+                >
+                <p class="panel__note" id="results-info">Showing all blog posts.</p>
+            </section>
+
+            <section class="panel panel--accent">
+                <h2>Why This Blog Stands Out</h2>
+                <ul class="feature-list">
+                    <li>Three original posts with images and metadata</li>
+                    <li>Responsive layout for desktop, tablet, and mobile</li>
+                    <li>Interactive comment forms powered by JavaScript</li>
+                    <li>Extra features like search and share buttons</li>
+                </ul>
+            </section>
+        </aside>
+
+        <!-- The main content area is populated dynamically from JavaScript data. -->
+        <section class="content-area" id="posts-section">
+            <div class="section-heading">
+                <p class="eyebrow">Latest Writing</p>
+                <h2>Featured Posts</h2>
+            </div>
+            <div id="posts-container" class="posts-grid" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <!-- The footer closes the page with a simple branded signature. -->
+    <footer class="site-footer">
+        <p>Ink & Horizon Blog | Designed for a front-end development assignment using HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
